@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
 
-  "homepage": "https://OnealPrama.github.io/portofolio",
+  "homepage": "https://onealprama.github.io/portofolio",
 
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
