@@ -1,0 +1,72 @@
+.nav{
+  position:sticky;
+  top:0;
+  z-index:1000; /* supaya selalu di atas */
+  background:#ffffff;
+  border-bottom:1px solid #e3e5ef;
+}
+
+
+.wrap{
+  max-width:950px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.links a{
+  text-decoration:none;
+  margin:0 10px;
+  color:#1f2b3d;
+  font-weight:600;
+}
+
+.nav{
+  position:sticky;
+  top:0;
+  background:#ffffff;
+  border-bottom:1px solid var(--border);
+  padding:10px 0;
+}
+
+.wrap{
+  max-width:950px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.links a{
+  text-decoration:none;
+  margin:0 10px;
+  color:#1f2b3d;
+  font-weight:600;
+}
+
+.links span{
+  cursor:pointer;
+  margin:0 10px;
+}
+
+.links span:hover{
+  opacity:.8;
+}
+
+.links button{
+  background:none;
+  border:none;
+  cursor:pointer;
+  margin:0 10px;
+  font-weight:600;
+  color:#1f2b3d;
+}
+
+.links button:hover{
+  opacity:.8;
+}
+
+.nav{
+  background:linear-gradient(135deg,#ffffff,#f5f7ff);
+}

@@ -1,0 +1,66 @@
+.hero{
+  background:linear-gradient(135deg,#13366f,#1f4ea9);
+   width:100%;
+  padding:80px 24px;
+  color:#ffffff;
+}
+
+.container{
+  max-width:950px;
+  margin:auto;
+  padding:0 14px;
+  text-align:center;
+}
+
+.title{
+  font-size:38px;
+  font-weight:800;
+  margin:0;
+}
+
+.role{
+  margin-top:6px;
+  font-size:16px;
+  opacity:.9;
+  letter-spacing:.5px;
+}
+
+.desc{
+  max-width:680px;
+  margin:18px auto 0;
+  opacity:.9;
+  line-height:1.7;
+}
+
+.actions{
+  margin-top:26px;
+  display:flex;
+  justify-content:center;
+  gap:12px;
+}
+
+/* Buttons */
+.btn-primary{
+  padding:10px 18px;
+  border-radius:12px;
+  background:#ffffff;
+  color:#1f2a40;
+  text-decoration:none;
+  font-weight:700;
+  border:1px solid #cfd5ec;
+}
+
+.btn-secondary{
+  padding:10px 18px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,.6);
+  color:#ffffff;
+  text-decoration:none;
+  font-weight:700;
+  backdrop-filter:blur(4px);
+}
+
+/* Mobile */
+@media(max-width:768px){
+  .title{ font-size:30px; }
+}
